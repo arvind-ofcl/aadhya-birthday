@@ -1,0 +1,32 @@
+Act as an expert front-end web developer and UI/UX designer. I want to create a highly attractive, modern, and responsive single-page birthday website for a baby girl's 1st birthday. 
+
+Here are the specific event details:
+- Name: Aadhyasri
+- Occasion: 1st Birthday Celebration
+- Actual Birthday: Monday, July 13
+- Celebration Party Date: Sunday, July 12
+- Time: Cake Cutting at 4:00 PM, followed by a Lunch
+- Venue: SREE UDAIYAR PARTY HALL, Madavaram Red Hills Rd, Natesan Nagar, Madhavaram, Chennai, Tamil Nadu 600060
+
+Available Assets & Media:
+- 12 monthly milestone photos (Month 1 through Month 12).
+- Dedicated header/background images.
+
+Design & Aesthetic Requirements:
+1. Color Palette: Pastel pinks, soft golds, cream, and subtle lilac. It must feel magical, elegant, and whimsical, yet clean and modern (not cluttered or dated).
+2. Typography: Elegant cursive/serif headings (like 'Playfair Display' or 'Great Vibes') paired with a clean, highly readable sans-serif font for body text.
+3. Animations: Smooth fade-ins on scroll, gentle floating animations for background elements (like faint stars, clouds, or balloons), and interactive hover effects on buttons and cards.
+
+Website Structure & Sections:
+- Hero Section: A stunning full-width header using a custom background image. Big, beautiful typography introducing "Aadhyasri's First Birthday". Include a highly styled JavaScript countdown timer ticking down to the celebration date (Sunday, July 12).
+- Event Details & Invitation Card: A dedicated, elegant card section showing the Date, Time, and Venue. Include two functional buttons: "Add to Calendar" and "View on Google Maps" (use placeholders for links).
+- "My First Year" Milestone Gallery: A beautifully organized interactive gallery showcasing the 12 monthly photos. On desktop, display this as a clean 3x4 or 4x3 grid. On mobile devices, ensure it gracefully transitions into a smooth, swipable carousel or a clean 1-column scrollable timeline. Each photo should have a matching caption card (e.g., "1 Month Old", "2 Months Old").
+- Little Stats Card: A small, charming section near the gallery to display her current favorites (e.g., "Weight: [X]", "First Word: [X]", "Favorite Toy: [X]").
+- Wishes & RSVP Section: An attractive, user-friendly form where guests can input their name, attendance status (Yes/No), number of guests, and a birthday blessing. 
+
+Technical Implementation Requirements:
+- Write the complete code in a single file using clean HTML5, Tailwind CSS (via CDN for modern, utility-first styling), and Vanilla JavaScript.
+- Do NOT use heavy external frameworks or wrappers like React or Vue; keep it to simple HTML/JS so I can run it locally or host it easily.
+- The site must be 100% mobile-first and fully responsive, as most guests will open this invitation on their phones.
+- Include a JavaScript-based pastel confetti explosion effect that triggers across the screen when a guest successfully clicks the "Submit RSVP" button.
+- Use clear Unsplash placeholder URLs for all images (e.g., src="month1.jpg" or standard placeholders) so I can easily identify where to swap in my own photo file paths later.
